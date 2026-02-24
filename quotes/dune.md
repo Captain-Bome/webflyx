@@ -4,6 +4,10 @@
 - "When Is A Gift Not A Gift?"
 - "The spice must flow."
 <<<<<<< HEAD
+<<<<<<< HEAD
 - "Fear is the mind-killer."
 =======
 >>>>>>> f5a5973 (H: added quote)
+=======
+- "Fear is the mind-killer."
+>>>>>>> 406da27 (I: added quote)
